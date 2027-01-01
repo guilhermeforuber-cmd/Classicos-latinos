@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guilhermeforuber-cmd.github.io/Classicos-latinos/sitemap.xml
